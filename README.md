@@ -1,88 +1,29 @@
-# Hello World! I'm POLKanokpol 👋
+# Kanokpol Natekuakul (POL)
 
+**Full-Stack Developer & QA Automation Engineer** · Nakhon Pathom, Thailand
 
-<div align="center">
-  <h3>✨ Full-Stack Developer & QA Automation Engineer | Creative Coding Enthusiast ✨</h3>
-  <p>📍 Nakhon Pathom, Thailand</p>
-</div>
+I build web apps with React, Next.js and Node.js, and test them end to end with Playwright, Robot Framework and Selenium.
 
----
+[Portfolio](https://my-portfolio-pol.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kanokpol-natekuakul) · [kanokpol.n.natekuakul@gmail.com](mailto:kanokpol.n.natekuakul@gmail.com)
 
-### 👤 About Me
+## Skills
 
-Hi! I'm **Kanokpol Natekuakul (POL)**. I am a passionate developer who loves building web applications and writing clean, reliable code. My experience ranges from crafting frontend UI experiences with **React** and **TailwindCSS**, rendering interactive 3D graphics using **Three.js**, setting up full-stack MERN projects, and ensuring high-quality software delivery through automated testing using **Robot Framework** and **Selenium**.
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,nodejs,express,postgres,mongodb,mysql,prisma,py,selenium,docker,git" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js, Node.js, Express, PostgreSQL, MongoDB, MySQL, Prisma, Python, Selenium, Docker, Git" />
 
-- 💻 I build responsive web apps and interactive creative coding projects.
-- ⚙️ I create command-line tools to streamline developer workflows.
-- 🧪 I write end-to-end automated testing scripts to ensure codebase reliability.
-- ⚡ Always looking to learn new technologies and improve my engineering skills.
+**Testing:** Playwright · Robot Framework · Selenium · Vitest · API testing
 
----
+## Projects
 
-### 🛠️ Tech Stack & Toolkit
+### Full-Stack
+- **[Food Delivery Marketplace](https://github.com/Kanokpol-Natekuakul/food_delivery_app)** — customer, merchant, rider and admin roles in one system. React, Fastify, PostgreSQL, Drizzle.
+- **[Pragunpai](https://github.com/Kanokpol-Natekuakul/pragunpai)** — insurance quote platform with an admin panel, email OTP and PDPA data purge. Next.js, Prisma, PostgreSQL.
+- **[Nebula Social](https://github.com/Kanokpol-Natekuakul/social_media_app)** ([live](https://social-media-app-n.vercel.app)) — social feed and private chat. Next.js, Prisma, Supabase.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs,nodejs,express,mongodb,py,mysql,git,github,vscode,postman" alt="My Tech Stack" />
-</div>
+### QA Automation
+- **[E-commerce test suite](https://github.com/Kanokpol-Natekuakul/ecom_test_playwright)** — login, cart and checkout tests with Page Object Model. Playwright, TypeScript.
+- **[Registration tests](https://github.com/Kanokpol-Natekuakul/automate-robot-selenium)** — Page Object tests with data in YAML. Robot Framework, Selenium.
 
-<br/>
-
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, TailwindCSS, Three.js |
-| **Backend & Databases** | Node.js, Express.js, MongoDB, Python, MySQL |
-| **QA & Automation** | Robot Framework, Selenium, API Testing |
-| **Tools & Version Control** | Git, GitHub, VS Code, Postman, CLI Development |
-
----
-
-### 🚀 Highlighted Repositories
-
-Here are some of the key projects I have worked on, showcasing different aspects of my skillset:
-
-#### 🌐 Full-Stack & Web Applications
-- **[Quickchat](https://github.com/Kanokpol-Natekuakul/Quickchat)**: A real-time chat application with smooth messaging capabilities.
-- **[Gocart](https://github.com/Kanokpol-Natekuakul/Gocart) / [quickcart](https://github.com/Kanokpol-Natekuakul/quickcart)**: Web shopping cart implementations utilizing reactive state management.
-- **[deepseek_clone](https://github.com/Kanokpol-Natekuakul/deepseek_clone)**: A modern replica of the DeepSeek web interface.
-- **[netflix_clone](https://github.com/Kanokpol-Natekuakul/netflix_clone)**: A fully responsive Netflix homepage interface.
-
-#### 🎨 Creative 3D Coding
-- **[car_treejs](https://github.com/Kanokpol-Natekuakul/car_treejs)**: An interactive 3D car visualizer developed using Three.js and JavaScript, allowing real-time camera angles and interaction.
-
-#### ⚙️ Utilities & CLI Tools
-- **[create-app-CLI-tool](https://github.com/Kanokpol-Natekuakul/create-app-CLI-tool)**: A handy CLI utility designed to bootstrap new applications quickly.
-- **[dependency-analyz](https://github.com/Kanokpol-Natekuakul/dependency-analyz)**: A tool for parsing and analyzing code dependencies in JavaScript projects.
-
-#### 🧪 Quality Assurance & Automation
-- **[automate-robot-selenium](https://github.com/Kanokpol-Natekuakul/automate-robot-selenium)**: End-to-end automation scripts built with Robot Framework and Selenium for web UI validation.
-
----
-
-### 📊 GitHub Stats & Activity
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats-git-master-kanokpol-natekuakuls-projects.vercel.app/api?username=Kanokpol-Natekuakul&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" width="100%" />
-      </td>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats-git-master-kanokpol-natekuakuls-projects.vercel.app/api/top-langs/?username=Kanokpol-Natekuakul&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kanokpol-Natekuakul&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b6b&stroke=58a6ff&currStreakNum=c9d1d9" alt="GitHub Streak" width="100%" />
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### 📫 Connect With Me
-
-- 🌐 Portfolio: [My Port](https://my-portfolio-pol.vercel.app/)
-- 💼 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/kanokpol-natekuakul) 
-- 📧 Email: kanokpol.n.natekuakul@gmail.com
-
+### 3D & Games
+- **[Skytether: Giant Hunters](https://github.com/Kanokpol-Natekuakul/titan-odm-r3f)** — browser action game with 2–4 player co-op. React Three Fiber, Rapier, Socket.IO.
+- **[FrostPlow](https://github.com/Kanokpol-Natekuakul/frostplow)** ([play](https://kanokpol-natekuakul.github.io/frostplow/)) — snow-plowing game for desktop and phones. React, Three.js.
+- **[Car configurator](https://github.com/Kanokpol-Natekuakul/bmw-m4-cs-configurator)** ([live](https://kanokpol-natekuakul.github.io/bmw-m4-cs-configurator/)) — every body panel generated in code, no model files. Three.js.
